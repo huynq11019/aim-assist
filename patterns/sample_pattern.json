@@ -1,0 +1,11 @@
+{
+  "weapon": "ar-example",
+  "game": "Generic FPS",
+  "leadMs": 150,
+  "pattern": [
+    { "t": 0, "dx": 0, "dy": 0 },
+    { "t": 50, "dx": 0.2, "dy": 0.4 },
+    { "t": 100, "dx": 0.4, "dy": 0.8 },
+    { "t": 150, "dx": 0.6, "dy": 1.1 }
+  ]
+}

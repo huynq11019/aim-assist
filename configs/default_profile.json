@@ -1,0 +1,17 @@
+{
+  "id": "default",
+  "name": "Baseline Profile",
+  "game": "Generic FPS",
+  "sensitivity": {
+    "dpi": 800,
+    "hipfire": 1.0,
+    "ads": 0.9
+  },
+  "deadZonePx": 12,
+  "onTargetEpsilonPx": 6,
+  "holdMillis": 150,
+  "detectionScoreThreshold": 0.35,
+  "detectionIouThreshold": 0.45,
+  "createdAt": "2025-01-01T00:00:00.000Z",
+  "updatedAt": "2025-01-01T00:00:00.000Z"
+}
